@@ -1,0 +1,17 @@
+{
+  "games": [
+    {
+      "name": "Jurassic Survival",
+      "package": "jurassic.survival.craft.z",
+      "lib": "libTeddyMods_Jurassic.so",
+      "url": "libs/libTeddyMods_Jurassic.so",
+      "bundled": "libTeddyMods.so"
+    },
+    {
+      "name": "Last Day on Earth",
+      "package": "zombie.survival.craft.z",
+      "lib": "libTeddyMods_LastDay.so",
+      "url": "libs/libTeddyMods_LastDay.so"
+    }
+  ]
+}
