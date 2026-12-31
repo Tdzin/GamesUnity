@@ -1,4 +1,4 @@
-{
+﻿{
   "games": [
     {
       "name": "Jurassic Survival",
@@ -12,6 +12,12 @@
       "package": "zombie.survival.craft.z",
       "lib": "libTeddyMods_LastDay.so",
       "url": "libs/libTeddyMods_LastDay.so"
+    },
+    {
+      "name": "Grim Soul: Dark Fantasy",
+      "package": "fantasy.survival.game.rpg",
+      "lib": "libTeddyMods_GrimSoul.so",
+      "url": "libs/libTeddyMods_GrimSoul.so"
     }
   ]
 }
