@@ -14,7 +14,7 @@
       "url": "libs/libTeddyMods_LastDay.so"
     },
     {
-      "name": "Grim Soul: Dark Fantasy",
+      "name": "Grim Soul",
       "package": "fantasy.survival.game.rpg",
       "lib": "libTeddyMods_GrimSoul.so",
       "url": "libs/libTeddyMods_GrimSoul.so"
